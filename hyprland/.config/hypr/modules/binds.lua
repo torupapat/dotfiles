@@ -30,7 +30,10 @@ hl.bind(mainMod .. " + right", hl.dsp.focus({ monitor = mon.vert }), grabbed)
 
 -- PoE binding
 local eh = os.getenv("HOME") .. "/.cargo/bin/exile-helper"
+local pc = os.getenv("HOME") .. "/.local/bin/price-copy"
 hl.bind(mainMod .. " + F1", hl.dsp.exec_cmd(eh .. " prev"))
 hl.bind(mainMod .. " + F2", hl.dsp.exec_cmd(eh .. " next"))
 hl.bind(mainMod .. " + F3", hl.dsp.exec_cmd(eh .. " toggle"))
 hl.bind(mainMod .. " + F4", hl.dsp.exec_cmd(eh .. " pause"))
+hl.bind(mainMod .. " + D", hl.dsp.exec_cmd(eh .. " price"), { release = true })
+hl.bind(mainMod .. " + Escape", hl.dsp.exec_cmd(eh .. " close"))
