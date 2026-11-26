@@ -1,0 +1,16 @@
+{
+    "custom/hub": {
+        "exec": "/home/torumon/.cargo/bin/hub-client waybar",
+        "return-type": "json",
+        "restart-interval": 5,
+        "exec-on-event": false,
+        "on-click": "/home/torumon/.local/bin/pc-agent on",
+        "menu": "on-click-right",
+        "menu-file": "~/.config/waybar/hub-menu.xml",
+        "menu-actions": {
+            "bridge-off": "/home/torumon/.local/bin/pc-agent off",
+            "bridge-log": "kitty --hold /home/torumon/.local/bin/pc-agent log",
+            "open-hub": "/home/torumon/.cargo/bin/hub-client up --from-bar"
+        }
+    }
+}

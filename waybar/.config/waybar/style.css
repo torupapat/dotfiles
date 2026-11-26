@@ -13,6 +13,7 @@ window#waybar {
 
 /* Styling the "Pills" */
 #cpu,
+#custom-hub,
 #temperature,
 #pulseaudio,
 #custom-gpu,

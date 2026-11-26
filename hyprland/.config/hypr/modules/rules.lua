@@ -36,3 +36,17 @@ hl.window_rule({
 	float = true,
 	center = true,
 })
+
+-- hub-client TUI rules
+hl.window_rule({
+	name = "hub-client",
+	match = { class = "^hub-client$" },
+	monitor = "DP-1",
+})
+
+-- pc-agent pop up rules
+hl.layer_rule({
+	name = "no-anim-pc-agent-popup",
+	match = { namespace = "^pc-agent-popup$" },
+	no_anim = true,
+})

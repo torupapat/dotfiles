@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- hub-client M10b: the right-click menu of the "hub" pill. Copy to ~/.config/waybar/hub-menu.xml.
+     Each id matches a key of "menu-actions" in modules/hub.json. -->
+<interface>
+  <object class="GtkMenu" id="menu">
+    <child>
+      <object class="GtkMenuItem" id="bridge-off">
+        <property name="label">Bridge off</property>
+      </object>
+    </child>
+    <child>
+      <object class="GtkMenuItem" id="bridge-log">
+        <property name="label">Bridge log</property>
+      </object>
+    </child>
+    <child>
+      <object class="GtkSeparatorMenuItem" id="sep1"/>
+    </child>
+    <child>
+      <object class="GtkMenuItem" id="open-hub">
+        <property name="label">Open hub-client</property>
+      </object>
+    </child>
+  </object>
+</interface>
